@@ -1,0 +1,29 @@
+# Welcome to the cal-set_id_from_web wiki!
+
+## This project is a plugin for calibre. 
+
+Calibre use id to identify uniquely the book. Based on the url address, the id contains only bay all the information needed to reconstruct the url address. Each and every metadata plugin should provide a function to encode the ID from the url ( id_from_url(self, url)) and another one to convert the id into an url ( get_book_url(self, identifiers) ).
+
+Calibre will chain all get_book_url() so providing an url about a book will end-up in the corresponding id.
+
+When gathering the metadata, if the id is known beforehand, the search will be bypassed and will jump immediately to the URL of the book metadata.  
+
+The goal of my project is to reduce the load on the search engines by using an interactive approach to set the id's. Incidentally, this will provide revenue for the site, more directly important this will set up the cookies for later to get a successful robotic access to the book.
+
+## The base of this project
+
+This is an extension of [noosfere_util](https://github.com/lrpirlet/cal-noosfere-util) that was limited to noosfere.com only.
+
+## Milestone
+
+The plugin is now able to create several id's for one book. The detached webengine has a basic bookmark, remembers cookies, and is able to pass several id's to the plugin.
+
+At exit of webengine, the calibre db will be updated for the selected books. One 'just' needs to trigger the gathering of the metadata. 
+
+##To do
+- documentation
+- internationalization?
+- push the noosfere unscramble_publisher function to a series of worker in the background
+- use this as a base to create entries in the calibre database about books i would like to get (such as other volume in a series)
+- auto magically chain this plugin to metadata gathering??
+
