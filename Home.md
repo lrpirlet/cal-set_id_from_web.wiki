@@ -23,6 +23,7 @@ At exit of webengine, the calibre db will be updated for the selected books. One
 ## To do
 
 - documentation
+- make the wiped out fields such as series optional
 - internationalization?
 - push the noosfere unscramble_publisher function to a series of worker in the background
 - use this as a base to create entries in the calibre database about books i would like to get (such as other volume in a series)
