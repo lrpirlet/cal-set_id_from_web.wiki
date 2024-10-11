@@ -20,6 +20,10 @@ The plugin is now able to create several id's for one book. The detached webengi
 
 At exit of webengine, the calibre db will be updated for the selected books. One 'just' needs to trigger the gathering of the metadata. 
 
+The webengine has a permanent basic bookmark, it remembers cookies.
+
+Some field will be wiped out in the anticipation that it will be restaured according to the chosen url rather than being populated by merged information from various site about to be correct (example: series field is sometime an easy way to connect different books with the same hero when the authors do not see a series)
+
 ## To do
 
 - documentation
